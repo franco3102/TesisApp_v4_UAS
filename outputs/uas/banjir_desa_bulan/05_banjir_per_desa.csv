@@ -1,0 +1,11 @@
+id_wilayah,kelurahan,bulan_banjir,elev_mean_m,elev_min_m,slope_mean_pct,jarak_ke_sungai_m
+DEN.SEL.PAN,Panjer,2,12.0,7.4,1.2,1402
+DEN.SEL.PED,Pedungan,3,10.1,5.2,1.5,428
+DEN.SEL.PEM,Pemogan,2,9.9,6.6,8.7,989
+DEN.SEL.REN,Renon,2,7.6,3.7,8.2,899
+DEN.SEL.SAJA,Sanur Kaja,1,6.0,4.5,2.8,1094
+DEN.SEL.SAN,Sanur,5,3.7,2.0,6.4,652
+DEN.SEL.SAUH,Sanur Kauh,1,5.0,0.7,8.7,1169
+DEN.SEL.SER,Serangan,0,10.0,6.7,7.1,920
+DEN.SEL.SES,Sesetan,2,9.0,5.1,6.6,1221
+DEN.SEL.SID,Sidakarya,1,10.9,6.1,4.3,1574

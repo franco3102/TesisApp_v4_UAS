@@ -1,0 +1,3 @@
+skema,latih,uji,n_uji,n_banjir_uji
+walk-forward,bulan sebelum m (minimal 6 bulan),2025-06 s.d. 2026-11,18,3
+holdout,"2024-12 s.d. 2025-12 (13 bulan, 4 banjir)",2026-01 s.d. 2026-11,11,1

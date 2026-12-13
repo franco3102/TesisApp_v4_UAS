@@ -1,0 +1,7 @@
+model,n,n_positif,TP,FP,FN,TN,precision,recall,F1,balanced_acc,false_alarm_rate,ROC_AUC,PR_AUC,Brier
+Baseline: mayoritas,180,15,0,0,15,165,0.0,0.0,0.0,0.5,0.0,0.1949,0.0735,0.0802
+Baseline: aturan hujan bulanan >= 300 mm,180,15,15,35,0,130,0.3,1.0,0.4615,0.8939,0.2121,0.9424,0.6933,0.1373
+Baseline: frekuensi historis desa,180,15,0,0,15,165,0.0,0.0,0.0,0.5,0.0,0.4675,0.1046,0.0825
+Regresi Logistik (hujan saja),180,15,11,19,4,146,0.3667,0.7333,0.4889,0.8091,0.1152,0.8818,0.3856,0.105
+Regresi Logistik (hujan + fisik desa),180,15,11,20,4,145,0.3548,0.7333,0.4783,0.8061,0.1212,0.8529,0.3568,0.1
+Random Forest (hujan + fisik desa),180,15,2,14,13,151,0.125,0.1333,0.129,0.5242,0.0848,0.6913,0.1809,0.1026

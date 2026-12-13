@@ -1,0 +1,13 @@
+evaluasi,model,n,n_positif,TP,FP,FN,TN,precision,recall,F1,balanced_acc,false_alarm_rate,ROC_AUC,PR_AUC,Brier
+walk-forward,Baseline: mayoritas,18,3,0,0,3,15,0.0,0.0,0.0,0.5,0.0,0.3,0.1481,0.1584
+walk-forward,Baseline: aturan hujan bulanan >= 300 mm,18,3,3,2,0,13,0.6,1.0,0.75,0.9333,0.1333,0.9556,0.8667,0.0906
+walk-forward,Baseline: persistensi (bulan lalu),18,3,0,3,3,12,0.0,0.0,0.0,0.4,0.2,0.4,0.1667,0.3333
+walk-forward,Regresi Logistik,18,3,2,2,1,13,0.5,0.6667,0.5714,0.7667,0.1333,0.9111,0.8095,0.1178
+walk-forward,Regresi Logistik (hanya RR_bulan),18,3,2,2,1,13,0.5,0.6667,0.5714,0.7667,0.1333,0.9556,0.8667,0.0837
+walk-forward,Random Forest,18,3,2,2,1,13,0.5,0.6667,0.5714,0.7667,0.1333,0.8222,0.5,0.1322
+holdout (uji >= 2026-01),Baseline: mayoritas,11,1,0,0,1,10,0.0,0.0,0.0,0.5,0.0,0.5,0.0909,0.1296
+holdout (uji >= 2026-01),Baseline: aturan hujan bulanan >= 300 mm,11,1,1,1,0,9,0.5,1.0,0.6667,0.95,0.1,1.0,1.0,0.0699
+holdout (uji >= 2026-01),Baseline: persistensi (bulan lalu),11,1,0,2,1,8,0.0,0.0,0.0,0.4,0.2,0.4,0.0909,0.2727
+holdout (uji >= 2026-01),Regresi Logistik,11,1,1,1,0,9,0.5,1.0,0.6667,0.95,0.1,1.0,1.0,0.0647
+holdout (uji >= 2026-01),Regresi Logistik (hanya RR_bulan),11,1,1,1,0,9,0.5,1.0,0.6667,0.95,0.1,1.0,1.0,0.0582
+holdout (uji >= 2026-01),Random Forest,11,1,1,1,0,9,0.5,1.0,0.6667,0.95,0.1,1.0,1.0,0.0663

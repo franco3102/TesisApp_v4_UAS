@@ -1,0 +1,11 @@
+id_wilayah,kelurahan,catatan_cek
+DEN.SEL.PAN,Panjer,jumlah_kk = 0
+DEN.SEL.PED,Pedungan,jumlah_kk = 0
+DEN.SEL.PEM,Pemogan,lereng rata-rata 8.7% > 5%; jumlah_kk = 0
+DEN.SEL.REN,Renon,lereng rata-rata 8.2% > 5%; jumlah_kk = 0
+DEN.SEL.SAN,Sanur,lereng rata-rata 6.4% > 5%; jumlah_kk = 0
+DEN.SEL.SAJA,Sanur Kaja,-
+DEN.SEL.SAUH,Sanur Kauh,lereng rata-rata 8.7% > 5%
+DEN.SEL.SER,Serangan,lereng rata-rata 7.1% > 5%; jumlah_kk = 0
+DEN.SEL.SES,Sesetan,lereng rata-rata 6.6% > 5%; jumlah_kk = 0
+DEN.SEL.SID,Sidakarya,jumlah_kk = 0

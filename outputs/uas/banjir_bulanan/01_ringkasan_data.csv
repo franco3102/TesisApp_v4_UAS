@@ -1,0 +1,3 @@
+sumber,stasiun/cakupan,jumlah_tersedia,jumlah_dipakai,kriteria
+BMKG Data Online - Data Iklim Bulanan (curah hujan bulanan),"Stasiun Geofisika Denpasar (WMO 97232; lintang -8.67689, bujur 115.21000)",24 bulan (2024-12 s.d. 2026-11),24 bulan,seluruh bulan pada file unduhan; tanpa sampling acak
+"Inventaris banjir sumber terbuka (BPBD, BNPB, berita)",Kecamatan Denpasar Selatan,8 tanggal (2024-01-13 s.d. 2026-02-24),6 tanggal dalam periode data hujan -> 5 bulan banjir,kejadian dengan tanggal dan desa/kelurahan Denpasar Selatan yang disebut eksplisit

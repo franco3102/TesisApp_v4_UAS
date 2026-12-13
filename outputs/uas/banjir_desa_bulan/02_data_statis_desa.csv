@@ -1,0 +1,11 @@
+id_wilayah,kelurahan,luas_km2,latitude,longitude,elev_min_m,elev_max_m,elev_mean_m,slope_mean_pct,slope_max_pct,jumlah_penduduk,jumlah_kk,id_sungai_terdekat,jarak_ke_sungai_m,nama_sungai,kepadatan_penduduk_per_km2,jumlah_fasilitas
+DEN.SEL.PAN,Panjer,3.59,-8.68,115.23,7.4,16.5,12.0,1.2,4.6,24241,0,SNG-005,1402,Tukad Teba,6752.37,2
+DEN.SEL.PED,Pedungan,7.49,-8.69,115.21,5.2,15.0,10.1,1.5,5.0,26150,0,SNG-004,428,Tukad Loloan,3491.32,0
+DEN.SEL.PEM,Pemogan,9.71,-8.71,115.2,6.6,13.2,9.9,8.7,14.4,32886,0,SNG-005,989,Tukad Teba,3386.82,1
+DEN.SEL.REN,Renon,2.54,-8.68,115.24,3.7,11.4,7.6,8.2,12.1,12506,0,SNG-005,899,Tukad Teba,4923.62,1
+DEN.SEL.SAN,Sanur,4.02,-8.68,115.26,2.0,5.4,3.7,6.4,9.8,9680,0,SNG-004,652,Tukad Loloan,2407.96,3
+DEN.SEL.SAJA,Sanur Kaja,2.69,-8.67,115.26,4.5,7.6,6.0,2.8,5.1,7944,1741,SNG-003,1094,Tukad Ayung,2953.16,1
+DEN.SEL.SAUH,Sanur Kauh,3.86,-8.7,115.25,0.7,9.4,5.0,8.7,11.4,12197,2972,SNG-001,1169,Tukad Badung,3159.84,1
+DEN.SEL.SER,Serangan,4.81,-8.73,115.24,6.7,13.4,10.0,7.1,10.7,4142,0,SNG-001,920,Tukad Badung,861.12,1
+DEN.SEL.SES,Sesetan,7.39,-8.7,115.22,5.1,12.8,9.0,6.6,9.8,40946,0,SNG-002,1221,Tukad Mati,5540.73,2
+DEN.SEL.SID,Sidakarya,3.89,-8.7,115.23,6.1,15.7,10.9,4.3,5.4,1635,0,SNG-003,1574,Tukad Ayung,420.31,1

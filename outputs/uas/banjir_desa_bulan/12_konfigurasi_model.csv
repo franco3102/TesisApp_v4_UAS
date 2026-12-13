@@ -1,0 +1,7 @@
+model,fitur,parameter
+Regresi Logistik (hujan saja),"RR_bulan, RR_bulan_lalu, RR_2bulan, musim_sin, musim_cos","{'C': 0.5, 'class_weight': 'balanced', 'random_state': 42}"
+Regresi Logistik (hujan + fisik desa),"RR_bulan, RR_bulan_lalu, RR_2bulan, musim_sin, musim_cos, elev_mean_m, elev_min_m, slope_mean_pct, jarak_ke_sungai_m","{'C': 0.5, 'class_weight': 'balanced', 'random_state': 42}"
+Random Forest (hujan + fisik desa),"RR_bulan, RR_bulan_lalu, RR_2bulan, musim_sin, musim_cos, elev_mean_m, elev_min_m, slope_mean_pct, jarak_ke_sungai_m","{'class_weight': 'balanced', 'max_depth': 3, 'min_samples_leaf': 3, 'n_estimators': 400, 'random_state': 42}"
+Baseline: mayoritas,-,aturan tetap
+Baseline: aturan hujan bulanan >= 300 mm,-,aturan tetap
+Baseline: frekuensi historis desa,-,aturan tetap

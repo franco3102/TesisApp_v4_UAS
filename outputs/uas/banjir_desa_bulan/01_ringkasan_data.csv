@@ -1,0 +1,9 @@
+data,sumber,tersedia,dipakai,peran
+HUJAN_BMKG (bulanan),"BMKG Data Online, Stasiun Geofisika Denpasar (WMO 97232)",24 bulan (2024-12 s.d. 2026-11),24 bulan,fitur hujan (sama untuk semua desa per bulan)
+BANJIR_EVENT,"inventaris sumber terbuka: BPBD Prov. Bali, BNPB, berita daring (URL per baris)","22 baris desa-hari, 8 tanggal",20 baris desa-hari dalam periode hujan -> 19 desa-bulan banjir,label
+ADMIN_MASTER,basis data tesis (diserahkan peneliti),43 desa/kelurahan,10 desa/kelurahan Kec. Denpasar Selatan,"unit analisis, luas"
+DEM_SLOPE,basis data tesis (diserahkan peneliti; hasil QGIS dari DEMNAS),43,10,"fitur fisik: elevasi rata-rata, elevasi minimum, lereng rata-rata"
+KELURAHAN_SUNGAI + SUNGAI,basis data tesis (diserahkan peneliti),"43 desa, 10 sungai",10 desa,fitur fisik: jarak ke sungai terdekat
+PENDUDUK_BPS,basis data tesis (diserahkan peneliti),43,10,paparan (bukan fitur model)
+FASILITAS,basis data tesis (diserahkan peneliti),30 titik,13 titik di Kec. Denpasar Selatan,paparan (bukan fitur model)
+DAMPAK_BANJIR,-,belum ada data dampak nyata per kejadian,0,tidak dipakai

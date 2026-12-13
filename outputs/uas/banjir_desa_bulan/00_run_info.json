@@ -1,0 +1,31 @@
+{
+  "tanggal_run": "2026-12-13T14:26:12+08:00",
+  "unit": "desa x bulan",
+  "kecamatan": "Denpasar Selatan",
+  "seed": 42,
+  "walk_forward_min_bulan_latih": 6,
+  "ambang": 0.5,
+  "model_terbaik(PR-AUC walk-forward)": "Regresi Logistik (hujan saja)",
+  "model_untuk_peringkat_dan_kepentingan_fitur": "Regresi Logistik (hujan + fisik desa)",
+  "file_bmkg": "DataIklimBulanan_2024-12_2026-11_StaGeof_Denpasar_97232.xlsx",
+  "file_data_statis": "data_statis_denpasar_selatan.xlsx",
+  "inventaris_banjir": "banjir_denpasar_selatan_2024_2026.csv",
+  "lingkungan": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "prosesor": "x86_64",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "gambar": [
+    "eda1_heatmap_banjir_desa_bulan.png",
+    "eda2_faktor_fisik_vs_banjir.png",
+    "pipeline_desa_bulan.png",
+    "hasil1_confusion_matrix_desa_bulan.png",
+    "hasil2_pr_curve_desa_bulan.png",
+    "hasil3_kesalahan_per_desa.png",
+    "hasil4_kepentingan_fitur.png"
+  ]
+}

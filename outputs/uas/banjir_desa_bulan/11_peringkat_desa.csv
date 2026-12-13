@@ -1,0 +1,11 @@
+id_wilayah,kelurahan,peluang_rata2_bulan_basah,jumlah_penduduk,kepadatan_penduduk_per_km2,jumlah_fasilitas,bulan_banjir
+DEN.SEL.SAN,Sanur,0.796,9680,2408.0,3,5
+DEN.SEL.PED,Pedungan,0.741,26150,3491.0,0,3
+DEN.SEL.SAJA,Sanur Kaja,0.599,7944,2953.0,1,1
+DEN.SEL.REN,Renon,0.593,12506,4924.0,1,2
+DEN.SEL.SER,Serangan,0.554,4142,861.0,1,0
+DEN.SEL.SAUH,Sanur Kauh,0.517,12197,3160.0,1,1
+DEN.SEL.PEM,Pemogan,0.516,32886,3387.0,1,2
+DEN.SEL.SES,Sesetan,0.455,40946,5541.0,2,2
+DEN.SEL.PAN,Panjer,0.412,24241,6752.0,2,2
+DEN.SEL.SID,Sidakarya,0.33,1635,420.0,1,1

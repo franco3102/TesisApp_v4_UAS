@@ -1,0 +1,13 @@
+partisi,model,n,n_positif,TP,FP,FN,TN,precision,recall,F1,balanced_acc,false_alarm_rate,ROC_AUC,PR_AUC,Brier
+latih,Baseline: mayoritas,130,10,0,0,10,120,0.0,0.0,0.0,0.5,0.0,0.5,0.0769,0.071
+uji,Baseline: mayoritas,110,9,0,0,9,101,0.0,0.0,0.0,0.5,0.0,0.5,0.0818,0.0751
+latih,Baseline: aturan hujan bulanan >= 300 mm,130,10,10,50,0,70,0.1667,1.0,0.2857,0.7917,0.4167,0.75,0.16,0.3
+uji,Baseline: aturan hujan bulanan >= 300 mm,110,9,9,11,0,90,0.45,1.0,0.6207,0.9455,0.1089,0.995,0.9,0.079
+latih,Baseline: frekuensi historis desa,130,10,0,0,10,120,0.0,0.0,0.0,0.5,0.0,0.8142,0.2205,0.0637
+uji,Baseline: frekuensi historis desa,110,9,0,0,9,101,0.0,0.0,0.0,0.5,0.0,0.5363,0.0879,0.0816
+latih,Regresi Logistik (hujan saja),130,10,9,41,1,79,0.18,0.9,0.3,0.7792,0.3417,0.875,0.2767,0.1717
+uji,Regresi Logistik (hujan saja),110,9,9,1,0,100,0.9,1.0,0.9474,0.995,0.0099,0.995,0.9,0.0268
+latih,Regresi Logistik (hujan + fisik desa),130,10,8,27,2,93,0.2286,0.8,0.3556,0.7875,0.225,0.9017,0.6208,0.1394
+uji,Regresi Logistik (hujan + fisik desa),110,9,8,3,1,98,0.7273,0.8889,0.8,0.9296,0.0297,0.9901,0.8997,0.0356
+latih,Random Forest (hujan + fisik desa),130,10,10,25,0,95,0.2857,1.0,0.4444,0.8958,0.2083,0.9825,0.8471,0.1009
+uji,Random Forest (hujan + fisik desa),110,9,2,2,7,99,0.5,0.2222,0.3077,0.6012,0.0198,0.9296,0.4437,0.0575

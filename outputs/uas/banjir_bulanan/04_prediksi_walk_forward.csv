@@ -1,0 +1,109 @@
+bulan,model,aktual,skor,prediksi,n_bulan_latih,n_banjir_latih
+2025-06,Baseline: mayoritas,0,0.3333,0,6,2
+2025-06,Baseline: aturan hujan bulanan >= 300 mm,0,0.3557,0,6,2
+2025-06,Baseline: persistensi (bulan lalu),0,0.0,0,6,2
+2025-06,Regresi Logistik,0,0.1855,0,6,2
+2025-06,Regresi Logistik (hanya RR_bulan),0,0.3244,0,6,2
+2025-06,Random Forest,0,0.3408,0,6,2
+2025-07,Baseline: mayoritas,0,0.2857,0,7,2
+2025-07,Baseline: aturan hujan bulanan >= 300 mm,0,0.2867,0,7,2
+2025-07,Baseline: persistensi (bulan lalu),0,0.0,0,7,2
+2025-07,Regresi Logistik,0,0.1951,0,7,2
+2025-07,Regresi Logistik (hanya RR_bulan),0,0.2526,0,7,2
+2025-07,Random Forest,0,0.2399,0,7,2
+2025-08,Baseline: mayoritas,0,0.25,0,8,2
+2025-08,Baseline: aturan hujan bulanan >= 300 mm,0,0.1372,0,8,2
+2025-08,Baseline: persistensi (bulan lalu),0,0.0,0,8,2
+2025-08,Regresi Logistik,0,0.1196,0,8,2
+2025-08,Regresi Logistik (hanya RR_bulan),0,0.1488,0,8,2
+2025-08,Random Forest,0,0.1626,0,8,2
+2025-09,Baseline: mayoritas,1,0.2222,0,9,2
+2025-09,Baseline: aturan hujan bulanan >= 300 mm,1,0.5467,1,9,2
+2025-09,Baseline: persistensi (bulan lalu),1,0.0,0,9,2
+2025-09,Regresi Logistik,1,0.3128,0,9,2
+2025-09,Regresi Logistik (hanya RR_bulan),1,0.4348,0,9,2
+2025-09,Random Forest,1,0.1977,0,9,2
+2025-10,Baseline: mayoritas,0,0.3,0,10,3
+2025-10,Baseline: aturan hujan bulanan >= 300 mm,0,0.0702,0,10,3
+2025-10,Baseline: persistensi (bulan lalu),0,1.0,1,10,3
+2025-10,Regresi Logistik,0,0.4261,0,10,3
+2025-10,Regresi Logistik (hanya RR_bulan),0,0.1563,0,10,3
+2025-10,Random Forest,0,0.3595,0,10,3
+2025-11,Baseline: mayoritas,0,0.2727,0,11,3
+2025-11,Baseline: aturan hujan bulanan >= 300 mm,0,0.6467,1,11,3
+2025-11,Baseline: persistensi (bulan lalu),0,0.0,0,11,3
+2025-11,Regresi Logistik,0,0.834,1,11,3
+2025-11,Regresi Logistik (hanya RR_bulan),0,0.6017,1,11,3
+2025-11,Random Forest,0,0.8168,1,11,3
+2025-12,Baseline: mayoritas,1,0.25,0,12,3
+2025-12,Baseline: aturan hujan bulanan >= 300 mm,1,0.928,1,12,3
+2025-12,Baseline: persistensi (bulan lalu),1,0.0,0,12,3
+2025-12,Regresi Logistik,1,0.8533,1,12,3
+2025-12,Regresi Logistik (hanya RR_bulan),1,0.798,1,12,3
+2025-12,Random Forest,1,0.7439,1,12,3
+2026-01,Baseline: mayoritas,0,0.3077,0,13,4
+2026-01,Baseline: aturan hujan bulanan >= 300 mm,0,0.6993,1,13,4
+2026-01,Baseline: persistensi (bulan lalu),0,1.0,1,13,4
+2026-01,Regresi Logistik,0,0.6606,1,13,4
+2026-01,Regresi Logistik (hanya RR_bulan),0,0.6115,1,13,4
+2026-01,Random Forest,0,0.6485,1,13,4
+2026-02,Baseline: mayoritas,1,0.2857,0,14,4
+2026-02,Baseline: aturan hujan bulanan >= 300 mm,1,1.0,1,14,4
+2026-02,Baseline: persistensi (bulan lalu),1,0.0,0,14,4
+2026-02,Regresi Logistik,1,0.8955,1,14,4
+2026-02,Regresi Logistik (hanya RR_bulan),1,0.9243,1,14,4
+2026-02,Random Forest,1,0.6907,1,14,4
+2026-03,Baseline: mayoritas,0,0.3333,0,15,5
+2026-03,Baseline: aturan hujan bulanan >= 300 mm,0,0.2887,0,15,5
+2026-03,Baseline: persistensi (bulan lalu),0,1.0,1,15,5
+2026-03,Regresi Logistik,0,0.132,0,15,5
+2026-03,Regresi Logistik (hanya RR_bulan),0,0.2147,0,15,5
+2026-03,Random Forest,0,0.3288,0,15,5
+2026-04,Baseline: mayoritas,0,0.3125,0,16,5
+2026-04,Baseline: aturan hujan bulanan >= 300 mm,0,0.1925,0,16,5
+2026-04,Baseline: persistensi (bulan lalu),0,0.0,0,16,5
+2026-04,Regresi Logistik,0,0.0792,0,16,5
+2026-04,Regresi Logistik (hanya RR_bulan),0,0.151,0,16,5
+2026-04,Random Forest,0,0.0541,0,16,5
+2026-05,Baseline: mayoritas,0,0.2941,0,17,5
+2026-05,Baseline: aturan hujan bulanan >= 300 mm,0,0.1168,0,17,5
+2026-05,Baseline: persistensi (bulan lalu),0,0.0,0,17,5
+2026-05,Regresi Logistik,0,0.0592,0,17,5
+2026-05,Regresi Logistik (hanya RR_bulan),0,0.1117,0,17,5
+2026-05,Random Forest,0,0.0358,0,17,5
+2026-06,Baseline: mayoritas,0,0.2778,0,18,5
+2026-06,Baseline: aturan hujan bulanan >= 300 mm,0,0.11,0,18,5
+2026-06,Baseline: persistensi (bulan lalu),0,0.0,0,18,5
+2026-06,Regresi Logistik,0,0.0705,0,18,5
+2026-06,Regresi Logistik (hanya RR_bulan),0,0.107,0,18,5
+2026-06,Random Forest,0,0.0634,0,18,5
+2026-07,Baseline: mayoritas,0,0.2632,0,19,5
+2026-07,Baseline: aturan hujan bulanan >= 300 mm,0,0.0072,0,19,5
+2026-07,Baseline: persistensi (bulan lalu),0,0.0,0,19,5
+2026-07,Regresi Logistik,0,0.0633,0,19,5
+2026-07,Regresi Logistik (hanya RR_bulan),0,0.07,0,19,5
+2026-07,Random Forest,0,0.0537,0,19,5
+2026-08,Baseline: mayoritas,0,0.25,0,20,5
+2026-08,Baseline: aturan hujan bulanan >= 300 mm,0,0.0,0,20,5
+2026-08,Baseline: persistensi (bulan lalu),0,0.0,0,20,5
+2026-08,Regresi Logistik,0,0.0866,0,20,5
+2026-08,Regresi Logistik (hanya RR_bulan),0,0.0684,0,20,5
+2026-08,Random Forest,0,0.0381,0,20,5
+2026-09,Baseline: mayoritas,0,0.2381,0,21,5
+2026-09,Baseline: aturan hujan bulanan >= 300 mm,0,0.0068,0,21,5
+2026-09,Baseline: persistensi (bulan lalu),0,0.0,0,21,5
+2026-09,Regresi Logistik,0,0.113,0,21,5
+2026-09,Regresi Logistik (hanya RR_bulan),0,0.0704,0,21,5
+2026-09,Random Forest,0,0.1324,0,21,5
+2026-10,Baseline: mayoritas,0,0.2273,0,22,5
+2026-10,Baseline: aturan hujan bulanan >= 300 mm,0,0.069,0,22,5
+2026-10,Baseline: persistensi (bulan lalu),0,0.0,0,22,5
+2026-10,Regresi Logistik,0,0.1528,0,22,5
+2026-10,Regresi Logistik (hanya RR_bulan),0,0.0905,0,22,5
+2026-10,Random Forest,0,0.1112,0,22,5
+2026-11,Baseline: mayoritas,0,0.2174,0,23,5
+2026-11,Baseline: aturan hujan bulanan >= 300 mm,0,0.3595,0,23,5
+2026-11,Baseline: persistensi (bulan lalu),0,0.0,0,23,5
+2026-11,Regresi Logistik,0,0.3688,0,23,5
+2026-11,Regresi Logistik (hanya RR_bulan),0,0.2716,0,23,5
+2026-11,Random Forest,0,0.0846,0,23,5

@@ -1,0 +1,7 @@
+model,fitur,parameter
+Regresi Logistik,"RR_bulan, RR_bulan_lalu, RR_2bulan, musim_sin, musim_cos","{'C': 1.0, 'class_weight': 'balanced', 'random_state': 42}"
+Regresi Logistik (hanya RR_bulan),RR_bulan,"{'C': 1.0, 'class_weight': 'balanced', 'random_state': 42}"
+Random Forest,"RR_bulan, RR_bulan_lalu, RR_2bulan, musim_sin, musim_cos","{'class_weight': 'balanced', 'max_depth': 2, 'min_samples_leaf': 2, 'n_estimators': 300, 'random_state': 42}"
+Baseline: mayoritas,-,aturan tetap
+Baseline: aturan hujan bulanan >= 300 mm,-,aturan tetap
+Baseline: persistensi (bulan lalu),-,aturan tetap
